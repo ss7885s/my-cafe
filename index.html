@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="바다 산책길에 들러 숲이 우거진 쉬어 가는 작은 카페">
+  <title>바닷가 숲속까페</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>바닷가 숲속까페</a>
+      <nav aria-label="페이지 안내">
+        <a href="#menu">메뉴</a>
+        <a href="#visit">방문 안내</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="cafe-name">
+      <div class="hero-copy">
+        <h1 id="cafe-name">바닷가<br>숲속까페</h1>
+        <p>바다 산책길에 들러 숲이 우거진 쉬어 가는 작은 카페</p>
+        <a class="menu-button" href="#reservation">예약 남기기 <span aria-hidden="true">↓</span></a>
+      </div>
+      <button class="menu-photo-button photo-zoom-button hero-photo-button" type="button" aria-haspopup="dialog" aria-label="카페 사진 크게 보기" data-preview-name="바닷가 숲속까페">
+        <img class="hero-image" src="images/cafe.jpg" alt="햇살이 드는 나무 테이블과 큰 창 너머의 소나무 숲, 잔물결 이는 바다" width="1536" height="1024" fetchpriority="high">
+        <span class="photo-zoom-icon" aria-hidden="true"></span>
+      </button>
+    </section>
+
+    <section class="menu-section" aria-labelledby="menu">
+      <h2 id="menu" tabindex="-1">메뉴</h2>
+      <ul class="menu-grid">
+        <li class="menu-card">
+          <button class="menu-photo-button photo-zoom-button" type="button" aria-haspopup="dialog" aria-label="아메리카노 사진 크게 보기">
+            <img src="images/menu1.jpg" alt="크림색 잔에 담긴 아메리카노" width="1536" height="1024" loading="lazy">
+            <span class="photo-zoom-icon" aria-hidden="true"></span>
+          </button>
+          <div class="menu-details"><h3>아메리카노</h3><p><data value="3900">3,900원</data></p></div>
+          <div class="menu-quantity-row">
+            <label>
+              <span>수량</span>
+              <select class="menu-quantity" aria-label="아메리카노 수량">
+                <option value="0">0개</option>
+                <option value="1">1개</option>
+                <option value="2">2개</option>
+                <option value="3">3개</option>
+                <option value="4">4개</option>
+                <option value="5">5개</option>
+                <option value="6">6개</option>
+                <option value="7">7개</option>
+                <option value="8">8개</option>
+                <option value="9">9개</option>
+                <option value="10">10개</option>
+              </select>
+            </label>
+            <p class="menu-subtotal">금액 <strong>0원</strong></p>
+          </div>
+        </li>
+        <li class="menu-card">
+          <button class="menu-photo-button photo-zoom-button" type="button" aria-haspopup="dialog" aria-label="콜드브루 사진 크게 보기">
+            <img src="images/menu2.jpg" alt="얼음과 함께 투명한 잔에 담긴 콜드브루" width="1536" height="1024" loading="lazy">
+            <span class="photo-zoom-icon" aria-hidden="true"></span>
+          </button>
+          <div class="menu-details"><h3>콜드브루</h3><p><data value="5400">5,400원</data></p></div>
+          <div class="menu-quantity-row">
+            <label>
+              <span>수량</span>
+              <select class="menu-quantity" aria-label="콜드브루 수량">
+                <option value="0">0개</option>
+                <option value="1">1개</option>
+                <option value="2">2개</option>
+                <option value="3">3개</option>
+                <option value="4">4개</option>
+                <option value="5">5개</option>
+                <option value="6">6개</option>
+                <option value="7">7개</option>
+                <option value="8">8개</option>
+                <option value="9">9개</option>
+                <option value="10">10개</option>
+              </select>
+            </label>
+            <p class="menu-subtotal">금액 <strong>0원</strong></p>
+          </div>
+        </li>
+        <li class="menu-card">
+          <button class="menu-photo-button photo-zoom-button" type="button" aria-haspopup="dialog" aria-label="핸드드립 사진 크게 보기">
+            <img src="images/menu3.jpg" alt="도자기 드리퍼와 유리 서버로 내린 핸드드립 커피" width="1536" height="1024" loading="lazy">
+            <span class="photo-zoom-icon" aria-hidden="true"></span>
+          </button>
+          <div class="menu-details"><h3>핸드드립</h3><p><data value="8500">8,500원</data></p></div>
+          <div class="menu-quantity-row">
+            <label>
+              <span>수량</span>
+              <select class="menu-quantity" aria-label="핸드드립 수량">
+                <option value="0">0개</option>
+                <option value="1">1개</option>
+                <option value="2">2개</option>
+                <option value="3">3개</option>
+                <option value="4">4개</option>
+                <option value="5">5개</option>
+                <option value="6">6개</option>
+                <option value="7">7개</option>
+                <option value="8">8개</option>
+                <option value="9">9개</option>
+                <option value="10">10개</option>
+              </select>
+            </label>
+            <p class="menu-subtotal">금액 <strong>0원</strong></p>
+          </div>
+        </li>
+        <li class="menu-card">
+          <button class="menu-photo-button photo-zoom-button" type="button" aria-haspopup="dialog" aria-label="카페라테 사진 크게 보기">
+            <img src="images/menu4.jpg" alt="우유 거품에 잎 모양을 그린 카페라테" width="1536" height="1024" loading="lazy">
+            <span class="photo-zoom-icon" aria-hidden="true"></span>
+          </button>
+          <div class="menu-details"><h3>카페라테</h3><p><data value="4800">4,800원</data></p></div>
+          <div class="menu-quantity-row">
+            <label>
+              <span>수량</span>
+              <select class="menu-quantity" aria-label="카페라테 수량">
+                <option value="0">0개</option>
+                <option value="1">1개</option>
+                <option value="2">2개</option>
+                <option value="3">3개</option>
+                <option value="4">4개</option>
+                <option value="5">5개</option>
+                <option value="6">6개</option>
+                <option value="7">7개</option>
+                <option value="8">8개</option>
+                <option value="9">9개</option>
+                <option value="10">10개</option>
+              </select>
+            </label>
+            <p class="menu-subtotal">금액 <strong>0원</strong></p>
+          </div>
+        </li>
+        <li class="menu-card">
+          <button class="menu-photo-button photo-zoom-button" type="button" aria-haspopup="dialog" aria-label="레몬에이드 사진 크게 보기">
+            <img src="images/menu5.jpg" alt="투명한 잔에 얼음과 레몬 조각을 담은 레몬에이드" width="1536" height="1024" loading="lazy">
+            <span class="photo-zoom-icon" aria-hidden="true"></span>
+          </button>
+          <div class="menu-details"><h3>레몬에이드</h3><p><data value="5900">5,900원</data></p></div>
+          <div class="menu-quantity-row">
+            <label>
+              <span>수량</span>
+              <select class="menu-quantity" aria-label="레몬에이드 수량">
+                <option value="0">0개</option>
+                <option value="1">1개</option>
+                <option value="2">2개</option>
+                <option value="3">3개</option>
+                <option value="4">4개</option>
+                <option value="5">5개</option>
+                <option value="6">6개</option>
+                <option value="7">7개</option>
+                <option value="8">8개</option>
+                <option value="9">9개</option>
+                <option value="10">10개</option>
+              </select>
+            </label>
+            <p class="menu-subtotal">금액 <strong>0원</strong></p>
+          </div>
+        </li>
+      </ul>
+      <section class="menu-order" aria-labelledby="menu-order-title">
+        <h3 id="menu-order-title">선택한 메뉴</h3>
+        <ul class="menu-order-items" hidden></ul>
+        <p class="menu-order-total">합계 <output class="menu-order-amount" aria-live="polite">0원</output></p>
+        <p>선택한 메뉴를 카운터에 보여 주세요. 결제는 카운터에서 해 주세요.</p>
+      </section>
+    </section>
+
+    <section class="visit-section" aria-labelledby="visit">
+      <h2 id="visit">방문 안내</h2>
+      <div class="visit-grid">
+        <div class="visit-item">
+          <h3>영업시간</h3>
+          <p>화~금 08:00~16:00</p>
+          <p>월·토·일·공휴일은 쉼</p>
+        </div>
+        <div class="visit-item">
+          <h3>오시는 길</h3>
+          <p>주문진항 옆</p>
+        </div>
+      </div>
+    </section>
+    <section class="reservation-section" aria-labelledby="reservation">
+      <h2 id="reservation" tabindex="-1">메뉴 예약 메모</h2>
+      <p class="reservation-note">내 예약 메모는 이 브라우저에 저장돼요. 손님이 직접 고치거나 지울 수 있어요.</p>
+      <form id="reservation-form" novalidate>
+        <div class="reservation-fields">
+          <div>
+            <label for="reservation-name">별명 (필수)</label>
+            <input id="reservation-name" name="nickname" required aria-describedby="reservation-name-error">
+            <p class="reservation-error" id="reservation-name-error" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="reservation-menu">메뉴 (필수)</label>
+            <select id="reservation-menu" name="menu" required aria-describedby="reservation-menu-error">
+              <option value="">메뉴를 골라 주세요</option>
+              <option>아메리카노</option>
+              <option>콜드브루</option>
+              <option>핸드드립</option>
+              <option>카페라테</option>
+              <option>레몬에이드</option>
+            </select>
+            <p class="reservation-error" id="reservation-menu-error" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="reservation-count">개수 (필수)</label>
+            <input id="reservation-count" name="quantity" type="number" min="1" max="10" step="1" required aria-describedby="reservation-count-error">
+            <p class="reservation-error" id="reservation-count-error" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="reservation-time">찾을 시간 (선택)</label>
+            <input id="reservation-time" name="pickupTime" type="time" aria-describedby="reservation-time-error">
+            <p class="reservation-error" id="reservation-time-error" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="reservation-actions">
+          <button class="reservation-button reservation-save" type="submit">저장</button>
+          <button class="reservation-button" id="reservation-cancel" type="button" hidden>취소</button>
+        </div>
+        <p class="reservation-status" id="reservation-status" role="status"></p>
+      </form>
+      <h3 class="reservation-total">내 예약 메모</h3>
+      <p id="reservation-total" tabindex="-1" aria-live="polite">예약 0건</p>
+      <p id="reservation-empty">아직 예약이 없어요. 위에서 메뉴를 골라 남겨 보세요</p>
+      <ul class="reservation-list" id="reservation-list"></ul>
+      <template id="reservation-row">
+        <li class="reservation-row">
+          <div>
+            <p class="reservation-item"></p>
+            <p class="reservation-time"></p>
+          </div>
+          <div class="reservation-actions">
+            <button class="reservation-button reservation-edit" type="button">고치기</button>
+            <button class="reservation-button reservation-delete" type="button">지우기</button>
+          </div>
+        </li>
+      </template>
+    </section>
+  </main>
+  <dialog class="menu-preview" aria-labelledby="preview-name" aria-describedby="preview-price">
+    <div class="preview-header">
+      <div>
+        <h2 id="preview-name"></h2>
+        <p id="preview-price"></p>
+      </div>
+      <form method="dialog">
+        <button class="preview-close" type="submit" autofocus>닫기</button>
+      </form>
+    </div>
+    <div class="preview-photo"></div>
+  </dialog>
+</body>
+</html>
